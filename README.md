@@ -1,2 +1,2 @@
-# skills-copilot-codespaces-vscode
+# skills
 My clone repository
